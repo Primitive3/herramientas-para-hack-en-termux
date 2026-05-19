@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" width="300" height="360">
+  <defs>
+    <linearGradient id="houseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE040;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#FFB800;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="roofGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF5500;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#CC2200;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB300;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#E06000;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A1A1A;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0A0A0A;stop-opacity:1"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background badge shape -->
+  <rect x="10" y="10" width="280" height="340" rx="32" ry="32" fill="url(#bgGrad)" filter="url(#shadow)"/>
+  <rect x="14" y="14" width="272" height="332" rx="29" ry="29" fill="none" stroke="#FF4400" stroke-width="2" opacity="0.6"/>
+
+  <!-- Swoosh bottom -->
+  <ellipse cx="150" cy="205" rx="118" ry="14" fill="none" stroke="#FF4400" stroke-width="6" stroke-dasharray="1 0" opacity="0.85"/>
+  <ellipse cx="150" cy="213" rx="105" ry="10" fill="none" stroke="#FF6600" stroke-width="3" opacity="0.5"/>
+
+  <!-- House body -->
+  <rect x="86" y="148" width="128" height="90" rx="6" ry="6" fill="url(#houseGrad)" stroke="#1A1A1A" stroke-width="3"/>
+
+  <!-- Door -->
+  <rect x="128" y="195" width="44" height="43" rx="4" ry="4" fill="#CC8800" stroke="#1A1A1A" stroke-width="2"/>
+  <rect x="132" y="199" width="36" height="35" rx="2" ry="2" fill="#BB7700"/>
+  <!-- Door knob -->
+  <circle cx="164" cy="218" r="3" fill="#1A1A1A"/>
+
+  <!-- Window left -->
+  <rect x="96" y="162" width="28" height="26" rx="3" ry="3" fill="#1A1A1A" stroke="#CC8800" stroke-width="2"/>
+  <line x1="96" y1="175" x2="124" y2="175" stroke="#CC8800" stroke-width="1.5"/>
+  <line x1="110" y1="162" x2="110" y2="188" stroke="#CC8800" stroke-width="1.5"/>
+
+  <!-- Window right -->
+  <rect x="176" y="162" width="28" height="26" rx="3" ry="3" fill="#1A1A1A" stroke="#CC8800" stroke-width="2"/>
+  <line x1="176" y1="175" x2="204" y2="175" stroke="#CC8800" stroke-width="1.5"/>
+  <line x1="190" y1="162" x2="190" y2="188" stroke="#CC8800" stroke-width="1.5"/>
+
+  <!-- Roof -->
+  <polygon points="150,62 72,155 228,155" fill="url(#roofGrad)" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round" filter="url(#shadow)"/>
+  <!-- Roof ridge highlight -->
+  <line x1="150" y1="62" x2="72" y2="155" stroke="#FF7744" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Chimney -->
+  <rect x="188" y="82" width="20" height="36" rx="3" ry="3" fill="url(#roofGrad)" stroke="#1A1A1A" stroke-width="2"/>
+  <!-- Smoke dots -->
+  <circle cx="198" cy="72" r="5" fill="#555" opacity="0.5"/>
+  <circle cx="192" cy="64" r="4" fill="#555" opacity="0.35"/>
+
+  <!-- Text CASA -->
+  <text x="150" y="262"
+    font-family="Arial Black, Impact, sans-serif"
+    font-size="52"
+    font-weight="900"
+    text-anchor="middle"
+    fill="url(#textGrad)"
+    stroke="#1A1A1A"
+    stroke-width="5"
+    stroke-linejoin="round"
+    paint-order="stroke"
+    letter-spacing="4">CASA</text>
+
+  <!-- Text FABIAN -->
+  <text x="150" y="318"
+    font-family="Arial Black, Impact, sans-serif"
+    font-size="46"
+    font-weight="900"
+    text-anchor="middle"
+    fill="url(#textGrad)"
+    stroke="#1A1A1A"
+    stroke-width="5"
+    stroke-linejoin="round"
+    paint-order="stroke"
+    letter-spacing="2">FABIAN</text>
+
+  <!-- Top accent dots -->
+  <circle cx="60" cy="35" r="4" fill="#FF4400" opacity="0.7"/>
+  <circle cx="240" cy="35" r="4" fill="#FF4400" opacity="0.7"/>
+</svg>

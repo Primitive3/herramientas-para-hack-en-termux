@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Favicon / app icon — 64x64 -->
+  <defs>
+    <linearGradient id="houseGradF" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE040"/>
+      <stop offset="100%" style="stop-color:#FFB800"/>
+    </linearGradient>
+    <linearGradient id="roofGradF" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF5500"/>
+      <stop offset="100%" style="stop-color:#CC2200"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square bg -->
+  <rect x="0" y="0" width="64" height="64" rx="12" ry="12" fill="#111111"/>
+  <rect x="2" y="2" width="60" height="60" rx="10" ry="10" fill="none" stroke="#FF4400" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Swoosh -->
+  <ellipse cx="32" cy="52" rx="24" ry="5" fill="none" stroke="#FF4400" stroke-width="3" opacity="0.9"/>
+
+  <!-- House body -->
+  <rect x="13" y="33" width="38" height="24" rx="2" fill="url(#houseGradF)" stroke="#111" stroke-width="1.5"/>
+
+  <!-- Door -->
+  <rect x="23" y="43" width="12" height="14" rx="2" fill="#CC8800" stroke="#111" stroke-width="1"/>
+
+  <!-- Window left -->
+  <rect x="14" y="37" width="7" height="6" rx="1" fill="#111" stroke="#CC8800" stroke-width="1"/>
+  <!-- Window right -->
+  <rect x="43" y="37" width="7" height="6" rx="1" fill="#111" stroke="#CC8800" stroke-width="1"/>
+
+  <!-- Roof -->
+  <polygon points="32,7 9,35 55,35" fill="url(#roofGradF)" stroke="#111" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- Chimney -->
+  <rect x="42" y="18" width="5" height="10" rx="1" fill="url(#roofGradF)" stroke="#111" stroke-width="1"/>
+</svg>

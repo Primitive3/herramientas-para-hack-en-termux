@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="houseGradI" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE040;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#FFB800;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="roofGradI" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF5500;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#CC2200;stop-opacity:1"/>
+    </linearGradient>
+    <filter id="shadowI">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Circular background -->
+  <circle cx="100" cy="100" r="96" fill="#111111"/>
+  <circle cx="100" cy="100" r="93" fill="none" stroke="#FF4400" stroke-width="2.5" opacity="0.7"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#FF6600" stroke-width="1" opacity="0.3"/>
+
+  <!-- Swoosh ring -->
+  <ellipse cx="100" cy="155" rx="75" ry="12" fill="none" stroke="#FF4400" stroke-width="6" opacity="0.9"/>
+  <ellipse cx="100" cy="163" rx="62" ry="8" fill="none" stroke="#FF6600" stroke-width="3" opacity="0.5"/>
+
+  <!-- House body -->
+  <rect x="44" y="100" width="112" height="70" rx="5" ry="5" fill="url(#houseGradI)" stroke="#111" stroke-width="3"/>
+
+  <!-- Door -->
+  <rect x="72" y="128" width="36" height="42" rx="4" ry="4" fill="#CC8800" stroke="#111" stroke-width="2"/>
+  <rect x="75" y="131" width="30" height="35" rx="2" ry="2" fill="#BB7700"/>
+  <circle cx="101" cy="151" r="3" fill="#111"/>
+
+  <!-- Window left -->
+  <rect x="50" y="110" width="20" height="18" rx="3" ry="3" fill="#111" stroke="#CC8800" stroke-width="2"/>
+  <line x1="50" y1="119" x2="70" y2="119" stroke="#CC8800" stroke-width="1.5"/>
+  <line x1="60" y1="110" x2="60" y2="128" stroke="#CC8800" stroke-width="1.5"/>
+
+  <!-- Window right -->
+  <rect x="130" y="110" width="20" height="18" rx="3" ry="3" fill="#111" stroke="#CC8800" stroke-width="2"/>
+  <line x1="130" y1="119" x2="150" y2="119" stroke="#CC8800" stroke-width="1.5"/>
+  <line x1="140" y1="110" x2="140" y2="128" stroke="#CC8800" stroke-width="1.5"/>
+
+  <!-- Roof -->
+  <polygon points="100,22 30,106 170,106" fill="url(#roofGradI)" stroke="#111" stroke-width="3" stroke-linejoin="round" filter="url(#shadowI)"/>
+  <line x1="100" y1="22" x2="30" y2="106" stroke="#FF7744" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Chimney -->
+  <rect x="132" y="50" width="16" height="32" rx="3" ry="3" fill="url(#roofGradI)" stroke="#111" stroke-width="2"/>
+  <circle cx="140" cy="42" r="5" fill="#444" opacity="0.5"/>
+  <circle cx="135" cy="34" r="4" fill="#444" opacity="0.35"/>
+</svg>

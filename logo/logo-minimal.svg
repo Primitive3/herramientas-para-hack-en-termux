@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100">
+  <!-- Minimal one-line version for banners, headers, watermarks -->
+  <defs>
+    <linearGradient id="houseGradM" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE040;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#FFB800;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="roofGradM" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF5500;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#CC2200;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="textGradM" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB300;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#E06000;stop-opacity:1"/>
+    </linearGradient>
+    <filter id="shadowM">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#00000066"/>
+    </filter>
+  </defs>
+
+  <!-- Dark pill background -->
+  <rect x="0" y="0" width="400" height="100" rx="16" ry="16" fill="#111111"/>
+  <rect x="2" y="2" width="396" height="96" rx="14" ry="14" fill="none" stroke="#FF4400" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- Mini house icon -->
+  <!-- Swoosh -->
+  <ellipse cx="56" cy="80" rx="40" ry="6" fill="none" stroke="#FF4400" stroke-width="3.5" opacity="0.85"/>
+
+  <!-- House body -->
+  <rect x="28" y="50" width="56" height="35" rx="3" fill="url(#houseGradM)" stroke="#111" stroke-width="2"/>
+
+  <!-- Door -->
+  <rect x="42" y="64" width="18" height="21" rx="2" fill="#CC8800" stroke="#111" stroke-width="1.5"/>
+
+  <!-- Windows -->
+  <rect x="30" y="56" width="10" height="9" rx="1.5" fill="#111" stroke="#CC8800" stroke-width="1.2"/>
+  <rect x="72" y="56" width="10" height="9" rx="1.5" fill="#111" stroke="#CC8800" stroke-width="1.2"/>
+
+  <!-- Roof -->
+  <polygon points="56,12 18,54 94,54" fill="url(#roofGradM)" stroke="#111" stroke-width="2" stroke-linejoin="round" filter="url(#shadowM)"/>
+
+  <!-- Chimney -->
+  <rect x="74" y="26" width="8" height="16" rx="1.5" fill="url(#roofGradM)" stroke="#111" stroke-width="1.5"/>
+
+  <!-- Divider line -->
+  <line x1="112" y1="18" x2="112" y2="82" stroke="#FF4400" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- Text in one line -->
+  <text x="130" y="68"
+    font-family="Arial Black, Impact, sans-serif"
+    font-size="46"
+    font-weight="900"
+    text-anchor="start"
+    fill="url(#textGradM)"
+    stroke="#111"
+    stroke-width="4"
+    stroke-linejoin="round"
+    paint-order="stroke"
+    letter-spacing="3">CASA FABIAN</text>
+</svg>
